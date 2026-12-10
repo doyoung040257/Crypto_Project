@@ -12,7 +12,7 @@
 ![Oracle](https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-![Period](https://img.shields.io/badge/%EA%B8%B0%EA%B0%84-2025.11.18_~_2026.01.07-ff7a00?style=flat-square)
+![Period](https://img.shields.io/badge/%EA%B8%B0%EA%B0%84-2025.11.18_~_2026.01.09-ff7a00?style=flat-square)
 ![Team](https://img.shields.io/badge/%ED%8C%80-%EC%BB%B4%ED%8C%8C%EC%9D%BC_(6%EB%AA%85)-ff7a00?style=flat-square)
 ![Role](https://img.shields.io/badge/%EA%B9%80%EB%8F%84%EC%98%81-%ED%8C%80%EC%9E%A5-1a1a1a?style=flat-square)
 
